@@ -1,0 +1,21 @@
+ticket,category
+I was charged twice for my subscription,Billing
+My account is locked,Account
+I want a refund,Refund
+The website is not loading,Technical
+Payment failed during checkout,Billing
+I cannot reset my password,Account
+App keeps crashing,Technical
+Need help updating billing details,Billing
+Unable to login to my account,Account
+Refund has not been processed,Refund
+Application freezes frequently,Technical
+Incorrect invoice received,Billing
+Password reset link not working,Account
+Cannot complete payment,Billing
+Website is very slow,Technical
+Need to cancel my subscription,Refund
+Billing amount is incorrect,Billing
+Account verification failed,Account
+Mobile app not opening,Technical
+Requesting refund for duplicate payment,Refund

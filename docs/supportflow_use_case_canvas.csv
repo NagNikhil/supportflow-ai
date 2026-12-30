@@ -1,0 +1,28 @@
+Section,Answer
+Use Case Title,AI Customer Support Ticket Classifier
+Business Problem,Customer support teams receive large numbers of tickets and manual sorting is slow and inefficient.
+Goal / Objective,Automatically classify and prioritize customer support tickets.
+Target Users,Customer support agents and managers
+End Users,Customers submitting support requests
+Input Data,"Customer emails, chat messages, support tickets"
+Data Sources,"CRM systems, helpdesk software, email systems"
+Data Type,Text data (unstructured)
+AI Technique,Natural Language Processing and Machine Learning
+Model Type,Supervised Learning Classification
+Possible Algorithms,"Logistic Regression, Random Forest, Naive Bayes, BERT"
+Features / Inputs,"Keywords, ticket text, urgency level, sentiment"
+Output / Prediction,Ticket category and priority level
+Example Output,Billing Issue – High Priority
+Interface,Web dashboard integrated with support system
+Human Involvement,Support agents review AI predictions
+Success Metrics,"Accuracy, Precision, Recall, F1-score"
+Business KPI,Reduced response time and improved customer satisfaction
+Risks,Incorrect ticket classification and biased predictions
+Ethical Concerns,Data privacy and fairness concerns
+Mitigation Strategy,Human review and regular model retraining
+Deployment Method,Cloud API integration
+Monitoring Plan,Monitor model accuracy and user feedback
+Maintenance Plan,Monthly retraining and performance checks
+Scalability Considerations,Handle increasing ticket volume and multiple languages
+Expected Benefits,Faster support responses and lower operational costs
+Future Improvements,Chatbot integration and multilingual support
